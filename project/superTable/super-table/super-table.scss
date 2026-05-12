@@ -1,0 +1,24 @@
+:host {
+  display: block;
+}
+
+::ng-deep .p-datatable {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--surface-border);
+}
+
+::ng-deep .p-datatable-thead > tr > th {
+  background: var(--surface-100);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+::ng-deep .p-datatable-tbody > tr:nth-child(even) {
+  background: var(--surface-50);
+}
+
+::ng-deep .p-datatable-tbody > tr:hover {
+  background: var(--surface-100);
+  transition: 0.2s ease;
+}
